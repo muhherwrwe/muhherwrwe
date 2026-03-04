@@ -98,7 +98,7 @@ I build fast, scalable storefronts with clean architecture, strong UX, and conve
 
 [![Email](https://img.shields.io/badge/Email-sheheryaruw98%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sheheryaruw98@gmail.com)
 [![Upwork](https://img.shields.io/badge/Upwork-View%20Profile-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01b2aec66bce1ab244?mp_source=share)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B923486464964-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923486464964)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B923486464964-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923486363964)
 
 </div>
 
